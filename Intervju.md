@@ -9,3 +9,4 @@ Dodijeljena tema: "Aplikacija za potražnju i ponudu poslova/usluga".
 7) Treba li biti omogućeno korisniku da se kroz aplikaciju prijavi na posao?
 8) Da li treba biti omogućeno svakom korisniku da objavi oglas?
 9) Da li se može aplikaciji pristupiti kao gost?
+10) Da li je potrebno da korisnik može označiti neki oglas kao "Omiljeni" pa da poslije može da prelista sve oglase koje je označio?
