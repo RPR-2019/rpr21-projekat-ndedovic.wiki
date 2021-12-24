@@ -11,7 +11,7 @@ Dodijeljena tema: "Aplikacija za potražnju i ponudu poslova/usluga".
 9) Da li se može aplikaciji pristupiti kao gost?
 10) Da li je potrebno da korisnik može označiti neki oglas kao "Omiljeni" pa da poslije može da prelista sve oglase koje je označio?
 
-
+***
 Odgovori na pitanja:
 1. Aplikacija mora posjedovati SignUp za korisnike koji još nisu registrovani te LogIn za korisnike koji su registrovani.
 2. Za korisnike koji traže posao i one koji ih nude Login nije potrebno razdvojiti. 
